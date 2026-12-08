@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "내 하루가 자라는 정원",
+    "slug": "my-growing-garden",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark"
+  }
+}
